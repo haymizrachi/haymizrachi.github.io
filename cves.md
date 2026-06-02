@@ -11,6 +11,8 @@ For more information, refer to my <a href="https://www.linkedin.com/in/hay-mizra
 
 | CVE Number | Description                       | Severity | Affected Software | Date Disclosure |
 |------------|-----------------------------------|----------|-------------------|-----------------|
+| [CVE-2026-47643](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-47643) | 	 Azure Stack Edge Remote Code Execution Vulnerability | Important (High)      | 	Microsoft Azure Stack Edge       | 6/09/2026     |
+| [CVE-2026-41098](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-41098) | 	Azure Stack Edge Stored XSS Vulnerability | Important (High)      | 	Microsoft Azure Stack Edge       | 6/09/2026     |
 | [CVE-2026-21515](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21515) | 	Azure IoT Central Elevation of Privilege Vulnerability | Critical      | 	Microsoft Azure IoT Central       | 4/23/2026     |
 | [CVE-2026-26121](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26121) | 	Azure IoT Explorer Information Disclosure Vulnerability | Important (High)      | 	Microsoft Azure IoT Explorer       | 3/10/2026     |
 | [CVE-2026-23664](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-23664) | 	Azure IoT Explorer Information Disclosure Vulnerability | Important (High)      | 	Microsoft Azure IoT Explorer       | 3/10/2026     |
