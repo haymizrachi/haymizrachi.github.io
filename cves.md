@@ -5,9 +5,11 @@ permalink: /cves/
 tags: cves
 ---
 
-Over the years, my security research has led to the discovery and responsible disclosure of more than 80+ Zero-Day vulnerabilities, all officially classified as CVEs.
+Over the years, my security research has resulted in the discovery and responsible disclosure of **80+ zero-day vulnerabilities**, spanning cloud infrastructure, industrial control systems, enterprise software, web applications, and network appliances.
 
-For more information, refer to my <a href="https://www.linkedin.com/in/hay-mizrachi">LinkedIn</a> profile.
+These vulnerabilities have been officially assigned **CVE identifiers** and disclosed through vendors, coordinated vulnerability disclosure programs, and security organizations including Microsoft, CISA, Wordfence, and CERT-VDE.
+
+For additional information about my security research and professional background, see my <a href="https://www.linkedin.com/in/hay-mizrachi">LinkedIn  profile</a>.
 
 | CVE Number | Description                       | Severity | Affected Software | Date Disclosure |
 |------------|-----------------------------------|----------|-------------------|-----------------|
