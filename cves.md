@@ -11,6 +11,7 @@ For more information, refer to my <a href="https://www.linkedin.com/in/hay-mizra
 
 | CVE Number | Description                       | Severity | Affected Software | Date Disclosure |
 |------------|-----------------------------------|----------|-------------------|-----------------|
+| [CVE-2026-69519](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69519) | 	 Azure Stack HCI Information Disclosure Vulnerability | Critical      | 	Microsoft Azure Stack HCI       | 08/20/2026     |
 | [CVE-2026-47643](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-47643) | 	 Azure Stack Edge Remote Code Execution Vulnerability | Important (High)      | 	Microsoft Azure Stack Edge       | 6/09/2026     |
 | [CVE-2026-41098](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-41098) | 	Azure Stack Edge Stored XSS Vulnerability | Important (High)      | 	Microsoft Azure Stack Edge       | 6/09/2026     |
 | [Hay Mizrachi with Microsoft](https://msrc.microsoft.com/update-guide/acknowledgement/online) | 	--- | ---      | Microsoft Online Services Acknowledgment      | 5/30/2026     |
