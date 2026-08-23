@@ -11,7 +11,7 @@ These vulnerabilities have been officially assigned **CVE identifiers** and disc
 
 For additional information about my security research and professional background, see my <a href="https://www.linkedin.com/in/hay-mizrachi">LinkedIn  profile</a>.
 
-| CVE Number | Description                       | Severity | Affected Software | Date Disclosure |
+| CVE | Description                       | Severity | Affected Software | Date Disclosure |
 |------------|-----------------------------------|----------|-------------------|-----------------|
 | [CVE-2026-69519](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69519) | 	 Azure Stack HCI Information Disclosure Vulnerability | Critical      | 	Microsoft Azure Stack HCI       | 08/20/2026     |
 | [CVE-2026-47643](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-47643) | 	 Azure Stack Edge Remote Code Execution Vulnerability | Important (High)      | 	Microsoft Azure Stack Edge       | 6/09/2026     |
