@@ -5,7 +5,7 @@ permalink: /cves/
 tags: cves
 ---
 
-Over the years, my security research has resulted in the discovery and responsible disclosure of **80+ zero-day vulnerabilities**, spanning cloud infrastructure, industrial control systems, enterprise software, web applications, and network appliances.
+Over the years, my security research has resulted in the discovery and responsible disclosure of **85+ zero-day vulnerabilities**, spanning cloud infrastructure, industrial control systems, enterprise software, web applications, and network appliances.
 
 These vulnerabilities have been officially assigned **CVE identifiers** and disclosed through vendors, coordinated vulnerability disclosure programs, and security organizations including Microsoft, CISA, Wordfence, and CERT-VDE.
 
